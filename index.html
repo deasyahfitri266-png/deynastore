@@ -1,0 +1,770 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Deyna Kpop Store</title>
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <style>
+body.dark{
+  background:#121212;
+  color:white;
+}
+
+body.dark header{
+  background:#1e1e1e;
+}
+
+body.dark .hero{
+  background:#222;
+}
+
+body.dark .welcome{
+  background:#1a1a1a;
+}
+
+body.dark .subscribe{
+  background:#1f1f1f;
+}
+
+body.dark .product-card{
+  background:#2a2a2a;
+}
+
+body.dark footer{
+  background:#151515;
+  color:#ccc;
+}
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      scroll-behavior:smooth;
+    }
+
+    body{
+      font-family:'Fredoka', sans-serif;
+      background:#fff;
+      color:#444;
+      overflow-x:hidden;
+    }
+
+    a{
+      text-decoration:none;
+    }
+
+    /* TOP BAR */
+
+    .top-bar{
+      background:#f7b6d2;
+      color:white;
+      text-align:center;
+      padding:8px;
+      font-size:13px;
+      letter-spacing:1px;
+      font-weight:500;
+    }
+
+    /* HEADER */
+
+    header{
+      background:white;
+      position:sticky;
+      top:0;
+      z-index:999;
+      box-shadow:0 2px 10px rgba(0,0,0,0.05);
+    }
+
+    .navbar{
+      max-width:1200px;
+      margin:auto;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      padding:25px 20px;
+    }
+
+    .logo{
+      font-size:45px;
+      font-weight:700;
+      color:#ff4fa3;
+      text-shadow:3px 3px 0 #ffc6de;
+    }
+
+    .nav-links{
+      display:flex;
+      gap:30px;
+    }
+
+    .nav-links a{
+      color:#ff4fa3;
+      font-weight:600;
+      transition:0.3s;
+    }
+
+    .nav-links a:hover{
+      color:#ff0080;
+    }
+
+    .icons{
+      display:flex;
+      gap:18px;
+      color:#ff4fa3;
+      font-size:18px;
+      cursor:pointer;
+    }
+
+    /* HERO */
+
+    .hero{
+      background:#ffd4e8;
+      min-height:90vh;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding:60px 20px;
+      position:relative;
+      overflow:hidden;
+    }
+
+    .hero::before{
+      content:'';
+      position:absolute;
+      width:600px;
+      height:600px;
+      background:#ffc0dc;
+      border-radius:50%;
+      top:-200px;
+      right:-150px;
+      opacity:0.5;
+    }
+
+    .hero-content{
+      max-width:1200px;
+      width:100%;
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      align-items:center;
+      gap:50px;
+      z-index:2;
+    }
+
+    .hero-image img{
+      width:100%;
+      border-radius:40px;
+      box-shadow:0 15px 40px rgba(255,105,180,0.3);
+    }
+
+    .hero-text h4{
+      color:#ff4fa3;
+      font-size:25px;
+      margin-bottom:10px;
+    }
+
+    .hero-text h1{
+      font-size:80px;
+      line-height:1;
+      color:#ff4fa3;
+      margin-bottom:20px;
+      text-shadow:4px 4px 0 #ffbdd8;
+    }
+
+    .hero-text p{
+      font-size:20px;
+      margin-bottom:30px;
+      color:#777;
+    }
+
+    .btn{
+      display:inline-block;
+      background:#ff4fa3;
+      color:white;
+      padding:15px 40px;
+      border-radius:50px;
+      font-size:18px;
+      font-weight:600;
+      transition:0.3s;
+      box-shadow:0 10px 20px rgba(255,79,163,0.3);
+    }
+
+    .btn:hover{
+      transform:translateY(-5px);
+      background:#ff1f8a;
+    }
+
+    /* CATEGORY */
+
+    .categories{
+      max-width:1200px;
+      margin:80px auto;
+      display:grid;
+      grid-template-columns:repeat(4,1fr);
+      gap:20px;
+      padding:0 20px;
+    }
+
+    .category-box{
+      background:#ffc6de;
+      border-radius:30px;
+      padding:50px 20px;
+      text-align:center;
+      transition:0.3s;
+      cursor:pointer;
+    }
+
+    .category-box:hover{
+      transform:translateY(-10px);
+      background:#ffb0d2;
+    }
+
+    .category-box h2{
+      color:white;
+      font-size:45px;
+      text-shadow:3px 3px 0 #ff78b8;
+    }
+
+    /* WELCOME */
+
+    .welcome{
+      background:#ffd7e8;
+      padding:80px 20px;
+      text-align:center;
+    }
+
+    .welcome h2{
+      color:#ff4fa3;
+      font-size:45px;
+      margin-bottom:20px;
+    }
+
+    .welcome p{
+      max-width:700px;
+      margin:auto;
+      color:#666;
+      font-size:18px;
+      line-height:1.8;
+    }
+
+    /* PRODUCTS */
+
+    .products{
+      max-width:1200px;
+      margin:100px auto;
+      padding:0 20px;
+    }
+
+    .section-title{
+      text-align:center;
+      font-size:45px;
+      color:#ff4fa3;
+      margin-bottom:50px;
+    }
+
+    .product-grid{
+      display:grid;
+      grid-template-columns:repeat(4,1fr);
+      gap:25px;
+    }
+
+    .product-card{
+      background:white;
+      border-radius:30px;
+      overflow:hidden;
+      box-shadow:0 10px 20px rgba(0,0,0,0.06);
+      transition:0.3s;
+    }
+
+    .product-card:hover{
+      transform:translateY(-10px);
+    }
+
+    .product-card img{
+      width:100%;
+      height:300px;
+      object-fit:cover;
+    }
+
+    .product-info{
+      padding:20px;
+    }
+
+    .product-info h3{
+      margin-bottom:10px;
+      color:#444;
+    }
+
+    .price{
+      color:#ff4fa3;
+      font-weight:700;
+      font-size:20px;
+    }
+
+    /* SUBSCRIBE */
+
+    .subscribe{
+      background:#ffd1e5;
+      padding:100px 20px;
+      text-align:center;
+    }
+
+    .subscribe h2{
+      font-size:70px;
+      color:#ff4fa3;
+      margin-bottom:20px;
+      text-shadow:4px 4px 0 #ffb5d5;
+    }
+
+    .subscribe p{
+      margin-bottom:30px;
+      color:#666;
+    }
+
+    .subscribe-form{
+      display:flex;
+      justify-content:center;
+      max-width:600px;
+      margin:auto;
+    }
+
+    .subscribe-form input{
+      width:100%;
+      padding:18px;
+      border:none;
+      border-radius:50px 0 0 50px;
+      outline:none;
+      font-size:16px;
+    }
+
+    .subscribe-form button{
+      border:none;
+      background:#ff4fa3;
+      color:white;
+      padding:18px 35px;
+      border-radius:0 50px 50px 0;
+      cursor:pointer;
+      font-weight:600;
+    }
+
+    /* FOOTER */
+
+    footer{
+      background:white;
+      text-align:center;
+      padding:30px;
+      color:#888;
+      font-size:14px;
+    }
+
+    /* RESPONSIVE */
+
+    @media(max-width:900px){
+
+      .hero-content{
+        grid-template-columns:1fr;
+        text-align:center;
+      }
+
+      .hero-text h1{
+        font-size:60px;
+      }
+
+      .categories{
+        grid-template-columns:repeat(2,1fr);
+      }
+
+      .product-grid{
+        grid-template-columns:repeat(2,1fr);
+      }
+    }
+
+    @media(max-width:600px){
+
+      .navbar{
+        flex-direction:column;
+        gap:20px;
+      }
+
+      .nav-links{
+        flex-wrap:wrap;
+        justify-content:center;
+      }
+
+      .hero-text h1{
+        font-size:45px;
+      }
+
+      .categories{
+        grid-template-columns:1fr;
+      }
+
+      .product-grid{
+        grid-template-columns:1fr;
+      }
+
+      .subscribe h2{
+        font-size:45px;
+      }
+
+      .subscribe-form{
+        flex-direction:column;
+        gap:15px;
+      }
+
+      .subscribe-form input,
+      .subscribe-form button{
+        border-radius:50px;
+      }
+
+/* =========================
+   DARK MODE
+========================= */
+
+body.dark{
+  background:#121212;
+  color:#f5f5f5;
+}
+
+body.dark header{
+  background:#1d1d1d;
+}
+
+body.dark .nav-links a,
+body.dark .icons,
+body.dark .logo{
+  color:#ff8cc6;
+}
+
+body.dark .hero{
+  background:#1f1f1f;
+}
+
+body.dark .welcome{
+  background:#1b1b1b;
+}
+
+body.dark .products{
+  background:#121212;
+}
+
+body.dark .product-card{
+  background:#1e1e1e;
+}
+
+body.dark .product-info h3{
+  color:#fff;
+}
+
+body.dark .welcome p,
+body.dark .hero-text p,
+body.dark .subscribe p{
+  color:#ccc;
+}
+
+body.dark .subscribe{
+  background:#1d1d1d;
+}
+
+body.dark footer{
+  background:#151515;
+  color:#bbb;
+}
+
+/* =========================
+   SEO SERVICES
+========================= */
+
+.services{
+  max-width:1200px;
+  margin:100px auto;
+  padding:0 20px;
+}
+
+.services-grid{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:25px;
+}
+
+.service-card{
+  background:#fff0f7;
+  padding:40px 25px;
+  border-radius:30px;
+  text-align:center;
+  transition:0.3s;
+  box-shadow:0 10px 20px rgba(255,105,180,0.1);
+}
+
+.service-card:hover{
+  transform:translateY(-10px);
+}
+
+.service-card i{
+  font-size:45px;
+  color:#ff4fa3;
+  margin-bottom:20px;
+}
+
+.service-card h3{
+  color:#ff4fa3;
+  margin-bottom:15px;
+  font-size:24px;
+}
+
+.service-card p{
+  color:#666;
+  line-height:1.7;
+}
+
+body.dark .service-card{
+  background:#1f1f1f;
+}
+
+body.dark .service-card p{
+  color:#ccc;
+}
+
+@media(max-width:900px){
+
+  .services-grid{
+    grid-template-columns:repeat(2,1fr);
+  }
+}
+
+@media(max-width:600px){
+
+  .services-grid{
+    grid-template-columns:1fr;
+  }
+}
+}
+  </style>
+</head>
+<body>
+
+  <!-- TOP BAR -->
+
+  <div class="top-bar">
+    FREE DELIVERY OVER ORDER OF $99 WITH CODE "DEYNA26"
+  </div>
+
+  <!-- HEADER -->
+
+  <header>
+    <div class="navbar">
+
+      <div class="logo">Deyna Kpop Store</div>
+
+      <div class="nav-links">
+        <a href="#">Home</a>
+        <a href="#">Shop</a>
+        <a href="#">About</a>
+        <a href="#">Blog</a>
+        <a href="#">Contact</a>
+      </div>
+
+      <div class="icons">
+        <i class="fa-brands fa-instagram"></i>
+        <i class="fa-brands fa-tiktok"></i>
+        <i class="fa-solid fa-bag-shopping"></i>
+
+        <!-- BUTTON DARK MODE -->
+        <i class="fa-solid fa-moon" id="themeToggle"></i>
+    </div>
+
+    </div>
+  </header>
+
+  <!-- HERO -->
+
+  <section class="hero">
+
+    <div class="hero-content">
+
+      <div class="hero-image">
+        <img src="https://i.ibb.co.com/zHZYmn62/1bdcece0aa480193b81c4c6d329504fc.jpg" alt="">
+      </div>
+
+      <div class="hero-text">
+        <h4>LET'S SHOP THE</h4>
+        <h1>New Arrivals</h1>
+        <p>Get 25% OFF on new arrivals and cute collections.</p>
+
+        <a href="#" class="btn">SHOP NOW</a>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- CATEGORY -->
+
+  <section class="categories">
+
+    <div class="category-box">
+      <h2>Best Sellers</h2>
+    </div>
+
+    <div class="category-box">
+      <h2>Sale</h2>
+    </div>
+
+    <div class="category-box">
+      <h2>New Arrivals</h2>
+    </div>
+
+    <div class="category-box">
+      <h2>All Items</h2>
+    </div>
+
+  </section>
+
+  <!-- WELCOME -->
+
+  <section class="welcome">
+
+    <h2>WELCOME TO DEYNA KPOP STORE</h2>
+
+    <p>
+  Explore the world of K-Pop merchandise with exclusive albums, photocard collections, lightsticks, fashion items, and aesthetic accessories specially designed for K-Pop fans who love Korean vibes and trendy styles.
+    </p>
+
+  </section>
+
+  <!-- PRODUCTS -->
+
+  <section class="products">
+
+    <h2 class="section-title">NEW ARRIVALS</h2>
+
+    <div class="product-grid">
+
+      <div class="product-card">
+        <img src="https://i.ibb.co.com/N6fvPrfq/4c74c0d0586b17105bf40bbe8c808849.jpg">
+        <div class="product-info">
+          <h3>Aesthetic Card Holder</h3>
+          <div class="price">$21.00</div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <img src="https://i.ibb.co.com/pv2wjFLR/10fab7dbd97bf56229e25594f90910dd.jpg">
+        <div class="product-info">
+          <h3>Cute Keychain</h3>
+          <div class="price">$24.00</div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <img src="https://i.ibb.co.com/mdY8H0n/595552ba6960431f7ab7e837557fe2a4.jpg">
+        <div class="product-info">
+          <h3>Album Merchandise</h3>
+          <div class="price">$24.00</div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <img src="https://i.ibb.co.com/xSMrs4sw/13e4f2b21dd9d8ac5ea40ba69941fd79.jpg">
+        <div class="product-info">
+          <h3>Lightstick Official</h3>
+          <div class="price">$21.00</div>
+        </div>
+      </div>
+
+    </div>
+
+<section class="services">
+
+  <h2 class="section-title">SEO SERVICES</h2>
+
+  <div class="services-grid">
+
+    <div class="service-card">
+      <i class="fa-solid fa-pen-nib"></i>
+      <h3>SEO On Page</h3>
+      <p>
+        Optimasi konten website, keyword, title, meta description,
+        dan struktur halaman agar mudah ditemukan di Google.
+      </p>
+    </div>
+
+    <div class="service-card">
+      <i class="fa-solid fa-link"></i>
+      <h3>SEO Off Page</h3>
+      <p>
+        Meningkatkan authority website melalui backlink berkualitas
+        dan promosi digital dari berbagai platform.
+      </p>
+    </div>
+
+    <div class="service-card">
+      <i class="fa-solid fa-gears"></i>
+      <h3>SEO Teknis</h3>
+      <p>
+        Mempercepat performa website, mobile friendly,
+        keamanan website, dan optimasi teknis lainnya.
+      </p>
+    </div>
+
+    <div class="service-card">
+      <i class="fa-solid fa-location-dot"></i>
+      <h3>SEO Lokal</h3>
+      <p>
+        Membantu bisnis tampil di Google Maps dan pencarian lokal
+        agar lebih mudah ditemukan customer sekitar.
+      </p>
+    </div>
+
+  </div>
+
+</section>
+
+  </section>
+
+  <!-- SUBSCRIBE -->
+
+  <section class="subscribe">
+
+    <h2>Subscribe</h2>
+
+    <p>Be the first to know about new collections and exclusive offers.</p>
+
+    <div class="subscribe-form">
+      <input type="email" placeholder="Enter your email">
+      <button>Subscribe</button>
+    </div>
+
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    © 2026 Deyna Kpop Store. All Rights Reserved.
+  </footer>
+
+  <script>
+
+const toggleBtn = document.getElementById("themeToggle");
+
+toggleBtn.addEventListener("click", () => {
+
+  document.body.classList.toggle("dark");
+
+  if(document.body.classList.contains("dark")){
+    toggleBtn.classList.remove("fa-moon");
+    toggleBtn.classList.add("fa-sun");
+  }else{
+    toggleBtn.classList.remove("fa-sun");
+    toggleBtn.classList.add("fa-moon");
+  }
+
+});
+
+</script>
+</body>
+</html>
